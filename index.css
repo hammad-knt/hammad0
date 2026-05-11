@@ -26,17 +26,17 @@ position: relative; bottom:300px;
 }
 .side{
   width: 300px;
-  padding: 10px;
+  padding: 15px;
   border: thin solid  #e3e6e6;
   background-color: white;
-  margin-bottom: 20px;
+  margin-bottom: 70px;
 }
 .side a {
 text-decoration: none;
 }
 .top {
   display: grid;
-  grid-template-columns: 1fr 1fr; /* 2 per row */
+  grid-template-columns: 1fr 1fr;
   gap: 10px;
   height: 50vh;
 }
@@ -64,10 +64,7 @@ color: white;
 font-size: 15px;
 }
 
- width: 100%;
- 
-}
 .deal{
 display: flex;
 justify-content: space-evenly;
-} */
+} 
